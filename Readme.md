@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7DCFFF&center=true&vCenter=true&width=650&lines=Building+full-stack+apps+with+Next.js%2C+React+%26+Node.js...;Integrating+Gemini+API%2C+RAG+%26+Vector+Embeddings...;Automating+workflows+with+n8n+%26+containerizing+with+Docker...;Solving+problems+with+Data+Structures+%26+Algorithms..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=7DCFFF&center=true&vCenter=true&width=700&lines=Full-stack+apps+with+Next.js%2C+React+%26+Node.js...;AI%2FML+with+Gemini+API%2C+LangChain+%26+RAG...;Automating+workflows+with+n8n+%26+Docker...;Solving+problems+with+DSA+%26+Algorithms..." alt="Typing SVG" />
 </div>
 
 <br/>
